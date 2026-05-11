@@ -1,0 +1,51 @@
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+
+# 字节码
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 打包 / 构建
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# 类型检查 / Lint 缓存
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# 环境与密钥（按需增删）
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 工具与编辑器（不需要同步时取消注释）
+# .idea/
+# .vscode/
+
+# 系统
+.DS_Store
+
+# uv：虚拟环境已在上方覆盖；应用项目通常提交 uv.lock，勿忽略
+# Poetry：应用项目通常提交 poetry.lock，勿忽略
